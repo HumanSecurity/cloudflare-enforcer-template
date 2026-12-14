@@ -7,7 +7,7 @@
     "build": "rollup -c rollup.config.js --bundleConfigAsCjs"
   },
   "dependencies": {
-    "@humansecurity/cloudflare-enforcer": "^6.3.2"
+    "@humansecurity/cloudflare-enforcer": "^7.0.0"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "^4.20230724.0",
